@@ -1,0 +1,42 @@
+{
+  "filepath": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/TLKM.JK_MA-Zig-Zag_20260604_102620.json",
+  "ticker": "TLKM.JK",
+  "methods": [
+    "MA",
+    "Zig-Zag"
+  ],
+  "indicators": [
+    "Price",
+    "OBV"
+  ],
+  "years_of_data": 5,
+  "trained_at": "2026-06-04T10:26:20",
+  "train_start": "2021-06-04",
+  "train_end": "2025-06-03",
+  "test_start": "2025-06-04",
+  "test_end": "2026-06-03",
+  "split_ratio": 0.8,
+  "metrics": {
+    "mse": 1737335.1621,
+    "mae": 1006.2173,
+    "mape": 31.8747,
+    "accuracy": 68.1253
+  },
+  "method_params": {
+    "MA": {
+      "best_window": 5,
+      "last_ma_value": 2601.12685546875,
+      "slope": 10.110436112253257,
+      "last_close": 2595.56494140625
+    },
+    "Zig-Zag": {
+      "threshold": 0.05,
+      "trend_slope": 16.14752394153226,
+      "last_pivot_price": 2623.37451171875,
+      "n_pivots_found": 46,
+      "use_fallback": false,
+      "fallback_params": {}
+    }
+  },
+  "plot_path": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/TLKM.JK_MA-Zig-Zag_20260604_102620.png"
+}

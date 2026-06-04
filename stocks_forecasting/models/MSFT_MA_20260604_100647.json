@@ -1,0 +1,34 @@
+{
+  "filepath": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/MSFT_MA_20260604_100647.json",
+  "ticker": "MSFT",
+  "methods": [
+    "MA"
+  ],
+  "indicators": [
+    "Price",
+    "OBV",
+    "MA"
+  ],
+  "years_of_data": 5,
+  "trained_at": "2026-06-04T10:06:47",
+  "train_start": "2021-08-13",
+  "train_end": "2025-06-16",
+  "test_start": "2025-06-17",
+  "test_end": "2026-06-03",
+  "split_ratio": 0.8,
+  "metrics": {
+    "mse": 40841.03,
+    "mae": 158.5328,
+    "mape": 37.4207,
+    "accuracy": 62.5793
+  },
+  "method_params": {
+    "MA": {
+      "best_window": 5,
+      "last_ma_value": 471.5355712890625,
+      "slope": 1.181088541360719,
+      "last_close": 475.3431701660156
+    }
+  },
+  "plot_path": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/MSFT_MA_20260604_100647.png"
+}

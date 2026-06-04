@@ -1,0 +1,34 @@
+{
+  "filepath": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/TLKM.JK_RPO_20260604_101318.json",
+  "ticker": "TLKM.JK",
+  "methods": [
+    "RPO"
+  ],
+  "indicators": [
+    "Price",
+    "MA"
+  ],
+  "years_of_data": 5,
+  "trained_at": "2026-06-04T10:13:18",
+  "train_start": "2021-08-16",
+  "train_end": "2025-06-19",
+  "test_start": "2025-06-20",
+  "test_end": "2026-06-03",
+  "split_ratio": 0.8,
+  "metrics": {
+    "mse": 1405575.2541,
+    "mae": 887.3073,
+    "mape": 28.1757,
+    "accuracy": 71.8243
+  },
+  "method_params": {
+    "RPO": {
+      "short_period": 5,
+      "long_period": 20,
+      "last_ema_long": 2651.794580183629,
+      "ema_long_slope": 12.2888950591417,
+      "last_rpo": 2.9693643979358955
+    }
+  },
+  "plot_path": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/TLKM.JK_RPO_20260604_101318.png"
+}

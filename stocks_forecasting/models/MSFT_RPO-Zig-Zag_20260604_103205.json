@@ -1,0 +1,45 @@
+{
+  "filepath": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/MSFT_RPO-Zig-Zag_20260604_103205.json",
+  "ticker": "MSFT",
+  "methods": [
+    "RPO",
+    "Zig-Zag"
+  ],
+  "indicators": [
+    "Price",
+    "OBV",
+    "MA",
+    "OHL"
+  ],
+  "years_of_data": 5,
+  "trained_at": "2026-06-04T10:32:05",
+  "train_start": "2021-08-13",
+  "train_end": "2025-06-16",
+  "test_start": "2025-06-17",
+  "test_end": "2026-06-03",
+  "split_ratio": 0.8,
+  "metrics": {
+    "mse": 134678.9503,
+    "mae": 300.5149,
+    "mape": 70.1216,
+    "accuracy": 29.8784
+  },
+  "method_params": {
+    "RPO": {
+      "short_period": 5,
+      "long_period": 20,
+      "last_ema_long": 459.2486673256824,
+      "ema_long_slope": 1.7464864457754432,
+      "last_rpo": 2.7277614283396168
+    },
+    "Zig-Zag": {
+      "threshold": 0.03,
+      "trend_slope": 3.069789788661859,
+      "last_pivot_price": 475.3431701660156,
+      "n_pivots_found": 95,
+      "use_fallback": false,
+      "fallback_params": {}
+    }
+  },
+  "plot_path": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/MSFT_RPO-Zig-Zag_20260604_103205.png"
+}

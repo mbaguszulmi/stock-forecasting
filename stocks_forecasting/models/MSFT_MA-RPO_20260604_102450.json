@@ -1,0 +1,42 @@
+{
+  "filepath": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/MSFT_MA-RPO_20260604_102450.json",
+  "ticker": "MSFT",
+  "methods": [
+    "MA",
+    "RPO"
+  ],
+  "indicators": [
+    "Price",
+    "OBV",
+    "OHL"
+  ],
+  "years_of_data": 5,
+  "trained_at": "2026-06-04T10:24:50",
+  "train_start": "2021-06-04",
+  "train_end": "2025-06-03",
+  "test_start": "2025-06-04",
+  "test_end": "2026-06-03",
+  "split_ratio": 0.8,
+  "metrics": {
+    "mse": 106392.7093,
+    "mae": 261.6562,
+    "mape": 61.11,
+    "accuracy": 38.89
+  },
+  "method_params": {
+    "MA": {
+      "best_window": 5,
+      "last_ma_value": 456.6206970214844,
+      "slope": 1.6579195363898036,
+      "last_close": 459.30126953125
+    },
+    "RPO": {
+      "short_period": 5,
+      "long_period": 20,
+      "last_ema_long": 443.99822184384465,
+      "ema_long_slope": 2.579469088583151,
+      "last_rpo": 2.913502072439165
+    }
+  },
+  "plot_path": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/MSFT_MA-RPO_20260604_102450.png"
+}

@@ -1,0 +1,43 @@
+{
+  "filepath": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/MSFT_MA-Zig-Zag_20260604_102825.json",
+  "ticker": "MSFT",
+  "methods": [
+    "MA",
+    "Zig-Zag"
+  ],
+  "indicators": [
+    "Price",
+    "OBV",
+    "OHL"
+  ],
+  "years_of_data": 5,
+  "trained_at": "2026-06-04T10:28:25",
+  "train_start": "2021-06-04",
+  "train_end": "2025-06-03",
+  "test_start": "2025-06-04",
+  "test_end": "2026-06-03",
+  "split_ratio": 0.8,
+  "metrics": {
+    "mse": 154106.2936,
+    "mae": 321.1456,
+    "mape": 74.6645,
+    "accuracy": 25.3355
+  },
+  "method_params": {
+    "MA": {
+      "best_window": 5,
+      "last_ma_value": 456.62070922851564,
+      "slope": 1.6579194124838463,
+      "last_close": 459.3013000488281
+    },
+    "Zig-Zag": {
+      "threshold": 0.03,
+      "trend_slope": 3.4559977213541666,
+      "last_pivot_price": 459.3013000488281,
+      "n_pivots_found": 95,
+      "use_fallback": false,
+      "fallback_params": {}
+    }
+  },
+  "plot_path": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/MSFT_MA-Zig-Zag_20260604_102825.png"
+}

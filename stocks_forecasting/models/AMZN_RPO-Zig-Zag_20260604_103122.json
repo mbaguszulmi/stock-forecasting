@@ -1,0 +1,44 @@
+{
+  "filepath": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/AMZN_RPO-Zig-Zag_20260604_103122.json",
+  "ticker": "AMZN",
+  "methods": [
+    "RPO",
+    "Zig-Zag"
+  ],
+  "indicators": [
+    "Price",
+    "OBV",
+    "OHL"
+  ],
+  "years_of_data": 5,
+  "trained_at": "2026-06-04T10:31:22",
+  "train_start": "2021-06-04",
+  "train_end": "2025-06-03",
+  "test_start": "2025-06-04",
+  "test_end": "2026-06-03",
+  "split_ratio": 0.8,
+  "metrics": {
+    "mse": 3697.8955,
+    "mae": 54.3954,
+    "mape": 23.0794,
+    "accuracy": 76.9206
+  },
+  "method_params": {
+    "RPO": {
+      "short_period": 5,
+      "long_period": 20,
+      "last_ema_long": 201.57778042771585,
+      "ema_long_slope": 0.9086643662749855,
+      "last_rpo": 1.9424734648006443
+    },
+    "Zig-Zag": {
+      "threshold": 0.03,
+      "trend_slope": -1.2974987030029297,
+      "last_pivot_price": 200.99000549316406,
+      "n_pivots_found": 138,
+      "use_fallback": false,
+      "fallback_params": {}
+    }
+  },
+  "plot_path": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/AMZN_RPO-Zig-Zag_20260604_103122.png"
+}

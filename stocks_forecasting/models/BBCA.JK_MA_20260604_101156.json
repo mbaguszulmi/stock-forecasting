@@ -1,0 +1,35 @@
+{
+  "filepath": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/BBCA.JK_MA_20260604_101156.json",
+  "ticker": "BBCA.JK",
+  "methods": [
+    "MA"
+  ],
+  "indicators": [
+    "Price",
+    "OBV",
+    "MA",
+    "OHL"
+  ],
+  "years_of_data": 5,
+  "trained_at": "2026-06-04T10:11:56",
+  "train_start": "2021-08-16",
+  "train_end": "2025-06-19",
+  "test_start": "2025-06-20",
+  "test_end": "2026-06-03",
+  "split_ratio": 0.8,
+  "metrics": {
+    "mse": 8778470.6623,
+    "mae": 2538.2441,
+    "mape": 36.3831,
+    "accuracy": 63.6169
+  },
+  "method_params": {
+    "MA": {
+      "best_window": 5,
+      "last_ma_value": 8508.80546875,
+      "slope": -31.608716224154147,
+      "last_close": 8351.763671875
+    }
+  },
+  "plot_path": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/BBCA.JK_MA_20260604_101156.png"
+}

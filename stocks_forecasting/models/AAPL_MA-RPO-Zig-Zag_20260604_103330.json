@@ -1,0 +1,51 @@
+{
+  "filepath": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/AAPL_MA-RPO-Zig-Zag_20260604_103330.json",
+  "ticker": "AAPL",
+  "methods": [
+    "MA",
+    "RPO",
+    "Zig-Zag"
+  ],
+  "indicators": [
+    "Price",
+    "OBV",
+    "MA"
+  ],
+  "years_of_data": 5,
+  "trained_at": "2026-06-04T10:33:30",
+  "train_start": "2021-08-13",
+  "train_end": "2025-06-16",
+  "test_start": "2025-06-17",
+  "test_end": "2026-06-03",
+  "split_ratio": 0.8,
+  "metrics": {
+    "mse": 26063.9721,
+    "mae": 144.0915,
+    "mape": 54.2923,
+    "accuracy": 45.7077
+  },
+  "method_params": {
+    "MA": {
+      "best_window": 5,
+      "last_ma_value": 198.317236328125,
+      "slope": -0.3966949967692629,
+      "last_close": 197.6359405517578
+    },
+    "RPO": {
+      "short_period": 5,
+      "long_period": 20,
+      "last_ema_long": 200.48829756157653,
+      "ema_long_slope": -0.24987885001370136,
+      "last_rpo": -1.186959358182902
+    },
+    "Zig-Zag": {
+      "threshold": 0.03,
+      "trend_slope": -1.48809814453125,
+      "last_pivot_price": 195.6737060546875,
+      "n_pivots_found": 98,
+      "use_fallback": false,
+      "fallback_params": {}
+    }
+  },
+  "plot_path": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/AAPL_MA-RPO-Zig-Zag_20260604_103330.png"
+}

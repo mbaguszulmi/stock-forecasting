@@ -1,0 +1,43 @@
+{
+  "filepath": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/BBCA.JK_RPO-Zig-Zag_20260604_102957.json",
+  "ticker": "BBCA.JK",
+  "methods": [
+    "RPO",
+    "Zig-Zag"
+  ],
+  "indicators": [
+    "Price",
+    "MA"
+  ],
+  "years_of_data": 5,
+  "trained_at": "2026-06-04T10:29:57",
+  "train_start": "2021-08-16",
+  "train_end": "2025-06-19",
+  "test_start": "2025-06-20",
+  "test_end": "2026-06-03",
+  "split_ratio": 0.8,
+  "metrics": {
+    "mse": 4302880.7046,
+    "mae": 1756.3243,
+    "mape": 25.0851,
+    "accuracy": 74.9149
+  },
+  "method_params": {
+    "RPO": {
+      "short_period": 5,
+      "long_period": 20,
+      "last_ema_long": 8625.25720309548,
+      "ema_long_slope": 2.0794783331520525,
+      "last_rpo": -1.5670151213907615
+    },
+    "Zig-Zag": {
+      "threshold": 0.03,
+      "trend_slope": -51.7873965992647,
+      "last_pivot_price": 8351.763671875,
+      "n_pivots_found": 88,
+      "use_fallback": false,
+      "fallback_params": {}
+    }
+  },
+  "plot_path": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/BBCA.JK_RPO-Zig-Zag_20260604_102957.png"
+}

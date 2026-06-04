@@ -1,0 +1,41 @@
+{
+  "filepath": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/AAPL_MA-RPO_20260604_102403.json",
+  "ticker": "AAPL",
+  "methods": [
+    "MA",
+    "RPO"
+  ],
+  "indicators": [
+    "Price",
+    "OHL"
+  ],
+  "years_of_data": 5,
+  "trained_at": "2026-06-04T10:24:03",
+  "train_start": "2021-06-04",
+  "train_end": "2025-06-03",
+  "test_start": "2025-06-04",
+  "test_end": "2026-06-03",
+  "split_ratio": 0.8,
+  "metrics": {
+    "mse": 4677.0645,
+    "mae": 60.3855,
+    "mape": 22.7047,
+    "accuracy": 77.2953
+  },
+  "method_params": {
+    "MA": {
+      "best_window": 5,
+      "last_ma_value": 200.4427978515625,
+      "slope": -0.11264216143385879,
+      "last_close": 202.46678161621094
+    },
+    "RPO": {
+      "short_period": 5,
+      "long_period": 20,
+      "last_ema_long": 202.34591840849302,
+      "ema_long_slope": -0.02980866799284501,
+      "last_rpo": -0.6802714586165841
+    }
+  },
+  "plot_path": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/AAPL_MA-RPO_20260604_102403.png"
+}

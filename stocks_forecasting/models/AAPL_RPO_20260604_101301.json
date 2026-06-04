@@ -1,0 +1,34 @@
+{
+  "filepath": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/AAPL_RPO_20260604_101301.json",
+  "ticker": "AAPL",
+  "methods": [
+    "RPO"
+  ],
+  "indicators": [
+    "Price",
+    "MA"
+  ],
+  "years_of_data": 5,
+  "trained_at": "2026-06-04T10:13:01",
+  "train_start": "2021-08-13",
+  "train_end": "2025-06-16",
+  "test_start": "2025-06-17",
+  "test_end": "2026-06-03",
+  "split_ratio": 0.8,
+  "metrics": {
+    "mse": 8923.5822,
+    "mae": 84.6838,
+    "mape": 31.8531,
+    "accuracy": 68.1469
+  },
+  "method_params": {
+    "RPO": {
+      "short_period": 5,
+      "long_period": 20,
+      "last_ema_long": 200.48829614162764,
+      "ema_long_slope": -0.24987871966059244,
+      "last_rpo": -1.1869611018175534
+    }
+  },
+  "plot_path": "/Users/mbaguszulmi/Documents/Project/forecasting/stocks_forecasting/models/AAPL_RPO_20260604_101301.png"
+}
